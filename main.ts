@@ -1,5 +1,7 @@
-// Citrus Sparkle, Rosy Heart, Musky Dry-Down (Inspired-By Roller) — original entry text, at most 800 characters,
-// written to /output/entry.txt for the make.fun gate and judge.
+// Citrus Sparkle, Rosy Heart, Musky Dry-Down — an original inspired-by
+// roller recipe from the public notes only (not the proprietary formula):
+// citrus top, rose-jasmine-lychee heart, patchouli-vetiver-vanilla-musk base.
+// At most 800 characters, written to /output/entry.txt for the judge.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const entry =
